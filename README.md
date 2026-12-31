@@ -25,3 +25,15 @@
 1. pip install -r requirements.txt
 2. 設定 GROQ_API_KEY 環境變數
 3. python app.py
+
+## 系統架構
+
+| 檔案名稱 | 職責 |
+| --- | --- |
+| config.py | 系統設定、餐廳清單、情緒清單、模型名稱及資料庫名稱 |
+| ai_parser.py | Groq AI 呼叫、回覆解讀及假 AI |
+| repository.py | SQLite 建表、新增評論及統計查詢 |
+| service.py | 評論驗證、應用邏輯、評分修正及統計排序 |
+| app.py | Gradio 網頁介面及使用者互動 |
+| requirements.txt | 專案所需的 Python 套件 |
+| .gitignore | 排除敏感資訊、資料庫及暫存檔案 |
