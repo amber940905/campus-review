@@ -1,5 +1,5 @@
 
-RESTAURANTS = ["一餐", "二餐", "咖啡廳"]
+RESTAURANTS = ["一餐", "二餐", "咖啡廳", "便利商店"]
 SENTIMENTS = ["正面", "中立", "負面"]
 MAX_REVIEW_LENGTH = 150
 MODEL_NAME = "openai/gpt-oss-20b"
