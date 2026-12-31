@@ -12,6 +12,7 @@ def handle_submit(content):
 with gr.Blocks(title="AI 校園餐廳評論分析") as demo:
 
     gr.Markdown("# AI 校園餐廳評論分析")
+    gr.Markdown("請輸入校園餐廳的用餐心得，系統將透過 AI 自動分析評分與情緒。")
 
     with gr.Group():
 
