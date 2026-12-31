@@ -41,7 +41,7 @@ def submit_review(content, ai_func=call_ai, db_name=DB_NAME):
         content, restaurant, rating, sentiment, db_name
     )
 
-    return f"已收到第 {review_id} 則評論：{restaurant} {rating} 分（{sentiment}）。"
+   return f"已收到第 {review_id} 則評論：{restaurant} {rating} 分（{sentiment}）。謝謝你的回饋！"
 
 
 def restaurant_statistics(db_name=DB_NAME):
